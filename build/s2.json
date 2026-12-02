@@ -1,5 +1,5 @@
 {
-"asAt": "2026-12-01 20:11",
+"asAt": "2026-12-02 20:18",
 "ages": {
 "U19 Boys": {
 "nights": {
@@ -1150,6 +1150,13 @@
 "l": "Neerim Wolves Blue",
 "ws": 49,
 "ls": 21
+},
+{
+"r": 9,
+"div": "D1",
+"w": "Bunyip Dream",
+"l": "Warranor Heat Fever",
+"ff": true
 }
 ],
 "next": {
@@ -1174,16 +1181,6 @@
 "time": "9:10pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 3",
-"status": "Upcoming"
-},
-{
-"date": "Thu 3 Dec",
-"div": "D1",
-"h": "Warranor Heat Fever",
-"a": "Bunyip Dream",
-"time": "9:10pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 2",
 "status": "Upcoming"
 },
 {
@@ -1316,7 +1313,8 @@
 4,
 5,
 6,
-7
+7,
+8
 ],
 "divisions": {
 "D1": [
@@ -1882,6 +1880,22 @@
 {
 "r": 8,
 "div": "D5",
+"w": "Chalkies Bandits",
+"l": "Neerim Wolves Blue",
+"ws": 28,
+"ls": 24
+},
+{
+"r": 8,
+"div": "D5",
+"w": "Rebels Meteors",
+"l": "Bunyip Heat",
+"ws": 38,
+"ls": 20
+},
+{
+"r": 8,
+"div": "D5",
 "w": "Rebels Rockets",
 "l": "Chalkies Thunder",
 "ws": 22,
@@ -1894,76 +1908,192 @@
 "l": "Chalkies Jets",
 "ws": 31,
 "ls": 28
+},
+{
+"r": 8,
+"div": "D4",
+"w": "Bunyip Pelicans",
+"l": "Rebels Comets",
+"ws": 49,
+"ls": 43
+},
+{
+"r": 8,
+"div": "D4",
+"w": "Rebels Typhoons",
+"l": "Chalkies Kings",
+"ws": 32,
+"ls": 30
+},
+{
+"r": 8,
+"div": "D3",
+"w": "Bunyip Knicks",
+"l": "Rebels Hurricanes",
+"ws": 51,
+"ls": 36
+},
+{
+"r": 8,
+"div": "D3",
+"w": "Chalkies Tigers",
+"l": "Bunyip Rockets",
+"ws": 48,
+"ls": 22
+},
+{
+"r": 8,
+"div": "D3",
+"w": "Devils Knights",
+"l": "Yarragon Wildcats",
+"ws": 39,
+"ls": 20
+},
+{
+"r": 8,
+"div": "D3",
+"w": "Gladiators Maximus",
+"l": "Devils Grizzlies",
+"ws": 29,
+"ls": 25
+},
+{
+"r": 8,
+"div": "D2",
+"w": "Bunyip Hawks",
+"l": "Neerim Wolves White",
+"ws": 72,
+"ls": 31
+},
+{
+"r": 8,
+"div": "D2",
+"w": "Bunyip Hornets",
+"l": "Devils Chiefs",
+"ws": 55,
+"ls": 20
+},
+{
+"r": 8,
+"div": "D2",
+"w": "Rebels Storm",
+"l": "Bunyip Nets",
+"ws": 40,
+"ls": 19
+},
+{
+"r": 8,
+"div": "D1",
+"w": "Devils Bucks",
+"l": "Bunyip Thunder",
+"ws": 52,
+"ls": 37
+},
+{
+"r": 8,
+"div": "D1",
+"w": "Rebels Suns",
+"l": "Neerim Wolves Black",
+"ws": 68,
+"ls": 51
+},
+{
+"r": 8,
+"div": "D1",
+"w": "Rebels Stars",
+"l": "Warranor Heat Kings",
+"ws": 95,
+"ls": 51
 }
 ],
 "next": {
-"r": 8,
-"date": "Tue 1 Dec",
+"r": 9,
+"date": "Tue 8 Dec",
 "games": [
 {
-"date": "Tue 1 Dec",
+"date": "Tue 8 Dec",
 "div": "D1",
-"h": "Devils Bucks",
-"a": "Bunyip Thunder",
-"time": "8:20pm",
-"venue": "Bellbird Park Indoor Centre",
-"court": "Court 1",
-"status": "Upcoming"
-},
-{
-"date": "Tue 1 Dec",
-"div": "D1",
-"h": "Neerim Wolves Black",
-"a": "Rebels Suns",
+"h": "Bunyip Thunder",
+"a": "Neerim Wolves Black",
 "time": "8:20pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 2",
 "status": "Upcoming"
 },
 {
-"date": "Tue 1 Dec",
+"date": "Tue 8 Dec",
 "div": "D1",
-"h": "Rebels Stars",
-"a": "Warranor Heat Kings",
+"h": "Warranor Heat Kings",
+"a": "Devils Bucks",
+"time": "8:20pm",
+"venue": "Bellbird Park Indoor Centre",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D1",
+"h": "Rebels Suns",
+"a": "Rebels Stars",
 "time": "8:20pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 3",
 "status": "Upcoming"
 },
 {
-"date": "Tue 1 Dec",
+"date": "Tue 8 Dec",
 "div": "D2",
-"h": "Neerim Wolves White",
-"a": "Bunyip Hawks",
+"h": "Rebels Storm",
+"a": "Neerim Wolves White",
 "time": "7:30pm",
 "venue": "Neerim South Basketball Stadium",
 "court": "Court 1",
 "status": "Upcoming"
 },
 {
-"date": "Tue 1 Dec",
+"date": "Tue 8 Dec",
 "div": "D2",
-"h": "Bunyip Hornets",
-"a": "Devils Chiefs",
+"h": "Bunyip Hawks",
+"a": "Bunyip Hornets",
+"time": "8:20pm",
+"venue": "Bunyip Recreation Reserve",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D2",
+"h": "Devils Chiefs",
+"a": "Bunyip Nets",
 "time": "8:20pm",
 "venue": "Bellbird Park Indoor Centre",
 "court": "Court 2",
 "status": "Upcoming"
 },
 {
-"date": "Tue 1 Dec",
-"div": "D2",
-"h": "Bunyip Nets",
-"a": "Rebels Storm",
-"time": "8:20pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 1",
+"date": "Tue 8 Dec",
+"div": "D3",
+"h": "Devils Knights",
+"a": "Gladiators Maximus",
+"time": "7:30pm",
+"venue": "Bellbird Park Indoor Centre",
+"court": "Court 2",
 "status": "Upcoming"
 },
 {
-"date": "Tue 1 Dec",
+"date": "Tue 8 Dec",
 "div": "D3",
-"h": "Rebels Hurricanes",
+"h": "Devils Grizzlies",
+"a": "Yarragon Wildcats",
+"time": "7:30pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 4",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D3",
+"h": "Chalkies Tigers",
 "a": "Bunyip Knicks",
 "time": "7:30pm",
 "venue": "Bunyip Recreation Reserve",
@@ -1971,72 +2101,72 @@
 "status": "Upcoming"
 },
 {
-"date": "Tue 1 Dec",
+"date": "Tue 8 Dec",
 "div": "D3",
-"h": "Bunyip Rockets",
-"a": "Chalkies Tigers",
-"time": "7:30pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 4",
-"status": "Upcoming"
-},
-{
-"date": "Tue 1 Dec",
-"div": "D3",
-"h": "Yarragon Wildcats",
-"a": "Devils Knights",
-"time": "7:30pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 2",
-"status": "Upcoming"
-},
-{
-"date": "Tue 1 Dec",
-"div": "D3",
-"h": "Gladiators Maximus",
-"a": "Devils Grizzlies",
-"time": "7:30pm",
-"venue": "Bellbird Park Indoor Centre",
-"court": "Court 2",
-"status": "Upcoming"
-},
-{
-"date": "Tue 1 Dec",
-"div": "D4",
-"h": "Rebels Comets",
-"a": "Bunyip Pelicans",
+"h": "Rebels Hurricanes",
+"a": "Bunyip Rockets",
 "time": "7:30pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 1",
 "status": "Upcoming"
 },
 {
-"date": "Tue 1 Dec",
+"date": "Tue 8 Dec",
 "div": "D4",
-"h": "Rebels Typhoons",
-"a": "Chalkies Kings",
+"h": "Bunyip Pelicans",
+"a": "Devils Vikings",
+"time": "7:30pm",
+"venue": "Bellbird Park Indoor Centre",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D4",
+"h": "Chalkies Jets",
+"a": "Rebels Typhoons",
 "time": "7:30pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 3",
 "status": "Upcoming"
 },
 {
-"date": "Tue 1 Dec",
+"date": "Tue 8 Dec",
+"div": "D4",
+"h": "Chalkies Kings",
+"a": "Devils Mavericks",
+"time": "7:30pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 2",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
 "div": "D5",
-"h": "Chalkies Bandits",
+"h": "Bunyip Heat",
 "a": "Neerim Wolves Blue",
+"time": "6:40pm",
+"venue": "Neerim South Basketball Stadium",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D5",
+"h": "Rebels Rockets",
+"a": "Rebels Meteors",
 "time": "8:20pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 4",
 "status": "Upcoming"
 },
 {
-"date": "Tue 1 Dec",
+"date": "Tue 8 Dec",
 "div": "D5",
-"h": "Bunyip Heat",
-"a": "Rebels Meteors",
+"h": "Chalkies Thunder",
+"a": "Chalkies Bandits",
 "time": "8:20pm",
-"venue": "Bunyip Recreation Reserve",
+"venue": "Warragul Leisure Centre",
 "court": "Court 1",
 "status": "Upcoming"
 }
@@ -2044,7 +2174,7 @@
 "byes": [
 {
 "div": "D4",
-"team": "Devils Mavericks"
+"team": "Rebels Comets"
 }
 ]
 }
@@ -2066,7 +2196,8 @@
 4,
 5,
 6,
-7
+7,
+8
 ],
 "divisions": {
 "D1": [
@@ -2858,6 +2989,14 @@
 {
 "r": 8,
 "div": "D3",
+"w": "Chalkies Mavericks",
+"l": "Devils Nets",
+"ws": 25,
+"ls": 19
+},
+{
+"r": 8,
+"div": "D3",
 "w": "Devils Spurs",
 "l": "Rebels Typhoons",
 "ws": 42,
@@ -2928,16 +3067,206 @@
 }
 ],
 "next": {
-"r": 8,
-"date": "Tue 1 Dec",
+"r": 9,
+"date": "Tue 8 Dec",
 "games": [
 {
-"date": "Tue 1 Dec",
-"div": "D3",
-"h": "Chalkies Mavericks",
-"a": "Devils Nets",
-"time": "7:30pm",
+"date": "Tue 8 Dec",
+"div": "D1",
+"h": "Chalkies Hoopers",
+"a": "Neerim Wolves Blue 1",
+"time": "5:50pm",
+"venue": "Neerim South Basketball Stadium",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D1",
+"h": "Devils Jets",
+"a": "Devils Clippers",
+"time": "6:40pm",
 "venue": "Bellbird Park Indoor Centre",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D1",
+"h": "Neerim Wolves White 1",
+"a": "Bunyip Bucks",
+"time": "6:40pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D1",
+"h": "Warranor Heat Hornets",
+"a": "Rebels Suns",
+"time": "6:40pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 2",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D2",
+"h": "Warranor Heat Breakers",
+"a": "Devils Knicks",
+"time": "5:50pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 4",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D2",
+"h": "Devils Hornets",
+"a": "Neerim Wolves Blue",
+"time": "5:50pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 3",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D2",
+"h": "Bunyip Cavaliers",
+"a": "Chalkies Redbacks",
+"time": "6:40pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 4",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D2",
+"h": "Chalkies United",
+"a": "Rebels Lightning",
+"time": "6:40pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 3",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D3",
+"h": "Rebels Meteors",
+"a": "Rebels Typhoons",
+"time": "5:00pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D3",
+"h": "Devils Spurs",
+"a": "Chalkies Mavericks",
+"time": "5:50pm",
+"venue": "Bellbird Park Indoor Centre",
+"court": "Court 2",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D3",
+"h": "Devils Nets",
+"a": "Devils Wizards",
+"time": "6:40pm",
+"venue": "Bellbird Park Indoor Centre",
+"court": "Court 2",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D3",
+"h": "Bunyip Sonics",
+"a": "Bunyip Bulldogs",
+"time": "6:40pm",
+"venue": "Bunyip Recreation Reserve",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D4",
+"h": "Neerim Wolves White",
+"a": "Chalkies Hornets",
+"time": "5:00pm",
+"venue": "Neerim South Basketball Stadium",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D4",
+"h": "Chalkies Taipans",
+"a": "Devils Raiders",
+"time": "5:00pm",
+"venue": "Bellbird Park Indoor Centre",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D4",
+"h": "Devils Lions",
+"a": "Devils Pacers",
+"time": "5:50pm",
+"venue": "Bellbird Park Indoor Centre",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D4",
+"h": "Rebels Thunder",
+"a": "Yarragon Wildcats",
+"time": "5:50pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D5",
+"h": "Bunyip Suns",
+"a": "Rebels Jets",
+"time": "5:00pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 3",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D5",
+"h": "Gladiators Trojans",
+"a": "Devils Magic",
+"time": "5:00pm",
+"venue": "Bellbird Park Indoor Centre",
+"court": "Court 2",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D5",
+"h": "Chalkies Vipers",
+"a": "Bunyip Lakers",
+"time": "5:00pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 4",
+"status": "Upcoming"
+},
+{
+"date": "Tue 8 Dec",
+"div": "D5",
+"h": "Devils Thunder",
+"a": "Bunyip Spurs",
+"time": "5:50pm",
+"venue": "Bunyip Recreation Reserve",
 "court": "Court 1",
 "status": "Upcoming"
 }
@@ -2945,11 +3274,11 @@
 "byes": [
 {
 "div": "D2",
-"team": "Warranor Heat Breakers"
+"team": "Gladiators Raiders"
 },
 {
 "div": "D4",
-"team": "Chalkies Hornets"
+"team": "Bunyip Grizzlies"
 }
 ]
 }
