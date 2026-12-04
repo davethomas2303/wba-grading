@@ -1,5 +1,5 @@
 {
-"asAt": "2026-12-04 07:24",
+"asAt": "2026-12-05 06:51",
 "ages": {
 "U19 Boys": {
 "nights": {
@@ -4054,7 +4054,8 @@
 4,
 5,
 6,
-8
+8,
+9
 ],
 "divisions": {
 "D1": [
@@ -4649,10 +4650,98 @@
 },
 {
 "r": 9,
+"div": "D5",
+"w": "Devils Suns",
+"l": "Devils Vipers",
+"ws": 33,
+"ls": 6
+},
+{
+"r": 9,
+"div": "D5",
+"w": "Gladiators Felix",
+"l": "Neerim Wolves Blue",
+"ws": 22,
+"ls": 9
+},
+{
+"r": 9,
+"div": "D5",
+"w": "Chalkies Vikings",
+"l": "Gladiators Raiders",
+"ws": 39,
+"ls": 5
+},
+{
+"r": 9,
+"div": "D2",
+"w": "Gladiators Titans",
+"l": "Devils Cavs",
+"ws": 29,
+"ls": 16
+},
+{
+"r": 9,
 "div": "D2",
 "w": "Warranor Heat Flyers",
 "l": "Gladiators Kings",
 "ff": true
+},
+{
+"r": 9,
+"div": "D2",
+"w": "Gladiators Trojans",
+"l": "Rebels Thunder",
+"ws": 27,
+"ls": 10
+},
+{
+"r": 9,
+"div": "D3",
+"w": "Devils Falcons",
+"l": "Neerim Wolves White",
+"ws": 22,
+"ls": 14
+},
+{
+"r": 9,
+"div": "D3",
+"w": "Bunyip Clippers",
+"l": "Chalkies Knights",
+"ws": 24,
+"ls": 12
+},
+{
+"r": 9,
+"div": "D3",
+"w": "Rebels Meteors",
+"l": "Gladiators Maximus",
+"ws": 15,
+"ls": 11
+},
+{
+"r": 9,
+"div": "D4",
+"w": "Bunyip Kings",
+"l": "Bunyip Mavericks",
+"ws": 31,
+"ls": 14
+},
+{
+"r": 9,
+"div": "D4",
+"w": "Devils Pistons",
+"l": "Devils Nuggets",
+"ws": 32,
+"ls": 10
+},
+{
+"r": 9,
+"div": "D4",
+"w": "Bunyip Lakers",
+"l": "Devils Kings",
+"ws": 16,
+"ls": 12
 },
 {
 "r": 9,
@@ -5245,7 +5334,8 @@
 5,
 6,
 7,
-8
+8,
+9
 ],
 "divisions": {
 "D1": [
@@ -5806,36 +5896,140 @@
 "ws": 13,
 "ls": 13,
 "draw": true
+},
+{
+"r": 9,
+"div": "D4",
+"w": "Devils Thunder",
+"l": "Warranor Heat Taipans",
+"ws": 11,
+"ls": 5
+},
+{
+"r": 9,
+"div": "D4",
+"w": "Bunyip Jazz",
+"l": "Devils Raptors",
+"ws": 11,
+"ls": 10
+},
+{
+"r": 9,
+"div": "D4",
+"w": "Gladiators Maximus",
+"l": "Rebels Rockets",
+"ws": 19,
+"ls": 6
+},
+{
+"r": 9,
+"div": "D2",
+"w": "Gladiators Caesars",
+"l": "Devils Jets",
+"ws": 25,
+"ls": 15
+},
+{
+"r": 9,
+"div": "D2",
+"w": "Gladiators Felix",
+"l": "Bunyip Magic",
+"ws": 20,
+"ls": 3
+},
+{
+"r": 9,
+"div": "D2",
+"w": "Devils Giants",
+"l": "Bunyip Stars",
+"ws": 19,
+"ls": 13
+},
+{
+"r": 9,
+"div": "D1",
+"w": "Bunyip Hawks",
+"l": "Devils Celtics",
+"ws": 20,
+"ls": 16
+},
+{
+"r": 9,
+"div": "D1",
+"w": "Chalkies Bears",
+"l": "Devils Magic",
+"ws": 45,
+"ls": 13
+},
+{
+"r": 9,
+"div": "D1",
+"w": "Gladiators Raiders",
+"l": "Rebels Hurricanes",
+"ws": 37,
+"ls": 19
+},
+{
+"r": 9,
+"div": "D1",
+"w": "Warranor Heat Vipers",
+"l": "Neerim Wolves",
+"ws": 22,
+"ls": 14
+},
+{
+"r": 9,
+"div": "D3",
+"w": "Devils Pistons",
+"l": "Devils Knicks",
+"ws": 26,
+"ls": 6
+},
+{
+"r": 9,
+"div": "D3",
+"w": "Gladiators Trojans",
+"l": "Chalkies Raptors",
+"ws": 20,
+"ls": 6
+},
+{
+"r": 9,
+"div": "D3",
+"w": "Bunyip Raptors",
+"l": "Rebels Jets",
+"ws": 26,
+"ls": 21
 }
 ],
 "next": {
-"r": 9,
-"date": "Fri 4 Dec",
+"r": 10,
+"date": "Fri 11 Dec",
 "games": [
 {
-"date": "Fri 4 Dec",
+"date": "Fri 11 Dec",
 "div": "D1",
-"h": "Chalkies Bears",
-"a": "Devils Magic",
+"h": "Gladiators Raiders",
+"a": "Bunyip Hawks",
 "time": "5:00pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 1",
 "status": "Upcoming"
 },
 {
-"date": "Fri 4 Dec",
+"date": "Fri 11 Dec",
 "div": "D1",
-"h": "Neerim Wolves",
-"a": "Warranor Heat Vipers",
+"h": "Rebels Hurricanes",
+"a": "Chalkies Bears",
 "time": "5:00pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 3",
 "status": "Upcoming"
 },
 {
-"date": "Fri 4 Dec",
+"date": "Fri 11 Dec",
 "div": "D1",
-"h": "Bunyip Hawks",
+"h": "Warranor Heat Vipers",
 "a": "Devils Celtics",
 "time": "5:50pm",
 "venue": "Warragul Leisure Centre",
@@ -5843,29 +6037,29 @@
 "status": "Upcoming"
 },
 {
-"date": "Fri 4 Dec",
+"date": "Fri 11 Dec",
 "div": "D1",
-"h": "Gladiators Raiders",
-"a": "Rebels Hurricanes",
+"h": "Neerim Wolves",
+"a": "Devils Magic",
 "time": "5:50pm",
-"venue": "Warragul Leisure Centre",
+"venue": "Neerim South Basketball Stadium",
 "court": "Court 1",
 "status": "Upcoming"
 },
 {
-"date": "Fri 4 Dec",
+"date": "Fri 11 Dec",
 "div": "D2",
-"h": "Devils Jets",
-"a": "Gladiators Caesars",
+"h": "Bunyip Stars",
+"a": "Gladiators Felix",
 "time": "5:50pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 3",
 "status": "Upcoming"
 },
 {
-"date": "Fri 4 Dec",
+"date": "Fri 11 Dec",
 "div": "D2",
-"h": "Gladiators Felix",
+"h": "Devils Jets",
 "a": "Bunyip Magic",
 "time": "5:50pm",
 "venue": "Bellbird Park Indoor Centre",
@@ -5873,9 +6067,9 @@
 "status": "Upcoming"
 },
 {
-"date": "Fri 4 Dec",
+"date": "Fri 11 Dec",
 "div": "D2",
-"h": "Bunyip Stars",
+"h": "Gladiators Caesars",
 "a": "Devils Giants",
 "time": "5:50pm",
 "venue": "Warragul Leisure Centre",
@@ -5883,29 +6077,29 @@
 "status": "Upcoming"
 },
 {
-"date": "Fri 4 Dec",
+"date": "Fri 11 Dec",
 "div": "D3",
-"h": "Devils Pistons",
-"a": "Devils Knicks",
+"h": "Bunyip Hornets",
+"a": "Chalkies Raptors",
 "time": "5:00pm",
 "venue": "Neerim South Basketball Stadium",
 "court": "Court 1",
 "status": "Upcoming"
 },
 {
-"date": "Fri 4 Dec",
+"date": "Fri 11 Dec",
 "div": "D3",
-"h": "Chalkies Raptors",
-"a": "Gladiators Trojans",
+"h": "Devils Knicks",
+"a": "Bunyip Raptors",
 "time": "5:00pm",
-"venue": "Drouin Primary School",
+"venue": "Bunyip Recreation Reserve",
 "court": "Court 1",
 "status": "Upcoming"
 },
 {
-"date": "Fri 4 Dec",
+"date": "Fri 11 Dec",
 "div": "D3",
-"h": "Bunyip Raptors",
+"h": "Gladiators Trojans",
 "a": "Rebels Jets",
 "time": "5:00pm",
 "venue": "Warragul Leisure Centre",
@@ -5913,32 +6107,32 @@
 "status": "Upcoming"
 },
 {
-"date": "Fri 4 Dec",
+"date": "Fri 11 Dec",
 "div": "D4",
-"h": "Warranor Heat Taipans",
-"a": "Devils Thunder",
+"h": "Devils Thunder",
+"a": "Devils Raptors",
 "time": "5:00pm",
 "venue": "Bellbird Park Indoor Centre",
 "court": "Court 1",
 "status": "Upcoming"
 },
 {
-"date": "Fri 4 Dec",
+"date": "Fri 11 Dec",
 "div": "D4",
-"h": "Gladiators Maximus",
-"a": "Rebels Rockets",
+"h": "Bunyip Jazz",
+"a": "Gladiators Maximus",
 "time": "5:00pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 4",
 "status": "Upcoming"
 },
 {
-"date": "Fri 4 Dec",
+"date": "Fri 11 Dec",
 "div": "D4",
-"h": "Devils Raptors",
-"a": "Bunyip Jazz",
+"h": "Rebels Rockets",
+"a": "Warranor Heat Taipans",
 "time": "5:50pm",
-"venue": "Drouin Primary School",
+"venue": "Warragul Leisure Centre",
 "court": "Court 1",
 "status": "Upcoming"
 }
@@ -5946,7 +6140,7 @@
 "byes": [
 {
 "div": "D3",
-"team": "Bunyip Hornets"
+"team": "Devils Pistons"
 }
 ]
 }
