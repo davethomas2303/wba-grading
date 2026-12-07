@@ -1,5 +1,5 @@
 {
-"asAt": "2026-12-07 08:03",
+"asAt": "2026-12-07 12:40",
 "ages": {
 "U19 Boys": {
 "nights": {
@@ -476,6 +476,13 @@
 "l": "Chalkies Force",
 "ws": 83,
 "ls": 38
+},
+{
+"r": 10,
+"div": "D2",
+"w": "Chalkies Breakers",
+"l": "Gladiators Raiders",
+"ff": true
 }
 ],
 "next": {
@@ -539,16 +546,6 @@
 "a": "Devils Sonics",
 "time": "5:00pm",
 "venue": "Bellbird Park Indoor Centre",
-"court": "Court 1",
-"status": "Upcoming"
-},
-{
-"date": "Mon 7 Dec",
-"div": "D2",
-"h": "Chalkies Breakers",
-"a": "Gladiators Raiders",
-"time": "5:00pm",
-"venue": "Warragul Leisure Centre",
 "court": "Court 1",
 "status": "Upcoming"
 },
@@ -2112,6 +2109,13 @@
 "l": "Warranor Heat Kings",
 "ws": 95,
 "ls": 51
+},
+{
+"r": 9,
+"div": "D5",
+"w": "Rebels Rockets",
+"l": "Rebels Meteors",
+"ff": true
 }
 ],
 "next": {
@@ -2256,16 +2260,6 @@
 "time": "6:40pm",
 "venue": "Neerim South Basketball Stadium",
 "court": "Court 1",
-"status": "Upcoming"
-},
-{
-"date": "Tue 8 Dec",
-"div": "D5",
-"h": "Rebels Rockets",
-"a": "Rebels Meteors",
-"time": "8:20pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 4",
 "status": "Upcoming"
 },
 {
