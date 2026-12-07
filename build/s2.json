@@ -1,5 +1,5 @@
 {
-"asAt": "2026-12-07 12:40",
+"asAt": "2026-12-08 10:48",
 "ages": {
 "U19 Boys": {
 "nights": {
@@ -18,7 +18,8 @@
 6,
 7,
 8,
-9
+9,
+10
 ],
 "divisions": {
 "D1": [
@@ -479,93 +480,167 @@
 },
 {
 "r": 10,
+"div": "D1",
+"w": "Bunyip Rockets",
+"l": "Rebels Meteors",
+"ws": 77,
+"ls": 12
+},
+{
+"r": 10,
+"div": "D1",
+"w": "Bunyip Sonics",
+"l": "Bunyip Taipan",
+"ws": 80,
+"ls": 74
+},
+{
+"r": 10,
+"div": "D1",
+"w": "Chalkies Bucks",
+"l": "Neerim Wolves Black",
+"ws": 31,
+"ls": 29
+},
+{
+"r": 10,
+"div": "D1",
+"w": "Neerim Wolves Blue",
+"l": "Yarragon Wildcats",
+"ws": 52,
+"ls": 34
+},
+{
+"r": 10,
+"div": "D2",
+"w": "Rebels Jets",
+"l": "Chalkies Force",
+"ws": 41,
+"ls": 23
+},
+{
+"r": 10,
+"div": "D2",
+"w": "Rebels Lightning",
+"l": "Bunyip Sharks",
+"ws": 59,
+"ls": 34
+},
+{
+"r": 10,
+"div": "D2",
+"w": "Devils Sonics",
+"l": "Devils Hawks",
+"ws": 44,
+"ls": 35
+},
+{
+"r": 10,
 "div": "D2",
 "w": "Chalkies Breakers",
 "l": "Gladiators Raiders",
 "ff": true
+},
+{
+"r": 10,
+"div": "D2",
+"w": "Gladiators Caesars",
+"l": "Neerim Wolves White",
+"ws": 66,
+"ls": 37
 }
 ],
 "next": {
-"r": 10,
-"date": "Mon 7 Dec",
+"r": 11,
+"date": "Mon 14 Dec",
 "games": [
 {
-"date": "Mon 7 Dec",
-"div": "D1",
-"h": "Bunyip Sonics",
-"a": "Bunyip Taipan",
-"time": "5:00pm",
-"venue": "Bellbird Park Indoor Centre",
-"court": "Court 2",
-"status": "Upcoming"
-},
-{
-"date": "Mon 7 Dec",
-"div": "D1",
-"h": "Chalkies Bucks",
-"a": "Neerim Wolves Black",
-"time": "5:00pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 3",
-"status": "Upcoming"
-},
-{
-"date": "Mon 7 Dec",
+"date": "Mon 14 Dec",
 "div": "D1",
 "h": "Bunyip Rockets",
-"a": "Rebels Meteors",
-"time": "5:50pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 2",
-"status": "Upcoming"
-},
-{
-"date": "Mon 7 Dec",
-"div": "D1",
-"h": "Neerim Wolves Blue",
-"a": "Yarragon Wildcats",
-"time": "5:50pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 3",
-"status": "Upcoming"
-},
-{
-"date": "Mon 7 Dec",
-"div": "D2",
-"h": "Rebels Lightning",
-"a": "Bunyip Sharks",
-"time": "5:00pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 4",
-"status": "Upcoming"
-},
-{
-"date": "Mon 7 Dec",
-"div": "D2",
-"h": "Devils Hawks",
-"a": "Devils Sonics",
+"a": "Bunyip Sonics",
 "time": "5:00pm",
 "venue": "Bellbird Park Indoor Centre",
 "court": "Court 1",
 "status": "Upcoming"
 },
 {
-"date": "Mon 7 Dec",
+"date": "Mon 14 Dec",
+"div": "D1",
+"h": "Neerim Wolves Blue",
+"a": "Bunyip Taipan",
+"time": "5:00pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Mon 14 Dec",
+"div": "D1",
+"h": "Devils Eagles",
+"a": "Neerim Wolves Black",
+"time": "5:50pm",
+"venue": "Bellbird Park Indoor Centre",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Mon 14 Dec",
+"div": "D1",
+"h": "Rebels Meteors",
+"a": "Chalkies Bucks",
+"time": "5:50pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 3",
+"status": "Upcoming"
+},
+{
+"date": "Mon 14 Dec",
+"div": "D2",
+"h": "Neerim Wolves White",
+"a": "Chalkies Force",
+"time": "5:00pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 4",
+"status": "Upcoming"
+},
+{
+"date": "Mon 14 Dec",
 "div": "D2",
 "h": "Gladiators Caesars",
-"a": "Neerim Wolves White",
+"a": "Bunyip Sharks",
+"time": "5:00pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 3",
+"status": "Upcoming"
+},
+{
+"date": "Mon 14 Dec",
+"div": "D2",
+"h": "Devils Sonics",
+"a": "Chalkies Breakers",
+"time": "5:00pm",
+"venue": "Bellbird Park Indoor Centre",
+"court": "Court 2",
+"status": "Upcoming"
+},
+{
+"date": "Mon 14 Dec",
+"div": "D2",
+"h": "Gladiators Raiders",
+"a": "Rebels Jets",
 "time": "5:00pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 2",
 "status": "Upcoming"
 },
 {
-"date": "Mon 7 Dec",
+"date": "Mon 14 Dec",
 "div": "D2",
-"h": "Chalkies Force",
-"a": "Rebels Jets",
+"h": "Rebels Lightning",
+"a": "Devils Hawks",
 "time": "5:50pm",
-"venue": "Bellbird Park Indoor Centre",
+"venue": "Warragul Leisure Centre",
 "court": "Court 2",
 "status": "Upcoming"
 }
@@ -573,7 +648,7 @@
 "byes": [
 {
 "div": "D1",
-"team": "Devils Eagles"
+"team": "Yarragon Wildcats"
 }
 ]
 }
