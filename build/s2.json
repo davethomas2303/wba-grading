@@ -1,5 +1,5 @@
 {
-"asAt": "2026-12-09 09:33",
+"asAt": "2026-12-09 10:53",
 "ages": {
 "U19 Boys": {
 "nights": {
@@ -1336,6 +1336,16 @@
 {
 "date": "Thu 10 Dec",
 "div": "D1",
+"h": "Gladiators Shadows",
+"a": "Warranor Heat Fever",
+"time": "5:50pm",
+"venue": "Neerim South Basketball Stadium",
+"court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Thu 10 Dec",
+"div": "D1",
 "h": "Warranor Heat Fire",
 "a": "Bunyip Flyers",
 "time": "6:40pm",
@@ -1361,16 +1371,6 @@
 "time": "9:10pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 2",
-"status": "Upcoming"
-},
-{
-"date": "Thu 10 Dec",
-"div": "D1",
-"h": "Gladiators Shadows",
-"a": "Warranor Heat Fever",
-"time": "9:10pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 1",
 "status": "Upcoming"
 },
 {
