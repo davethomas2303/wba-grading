@@ -1,5 +1,5 @@
 {
-"asAt": "2026-12-08 13:45",
+"asAt": "2026-12-08 17:37",
 "ages": {
 "U19 Boys": {
 "nights": {
@@ -3993,6 +3993,13 @@
 },
 {
 "r": 10,
+"div": "D1",
+"w": "Bunyip Aces",
+"l": "Warranor Heat Phantoms",
+"ff": true
+},
+{
+"r": 10,
 "div": "D2",
 "w": "Rebels Gems",
 "l": "Yarragon Wildcats",
@@ -4003,16 +4010,6 @@
 "r": 10,
 "date": "Thu 10 Dec",
 "games": [
-{
-"date": "Thu 10 Dec",
-"div": "D1",
-"h": "Warranor Heat Phantoms",
-"a": "Bunyip Aces",
-"time": "6:40pm",
-"venue": "Bunyip Recreation Reserve",
-"court": "Court 1",
-"status": "Upcoming"
-},
 {
 "date": "Thu 10 Dec",
 "div": "D1",
