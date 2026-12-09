@@ -1,5 +1,5 @@
 {
-"asAt": "2026-12-09 10:53",
+"asAt": "2026-12-09 15:29",
 "ages": {
 "U19 Boys": {
 "nights": {
@@ -1327,6 +1327,13 @@
 "l": "Gladiators Shadows",
 "ws": 33,
 "ls": 22
+},
+{
+"r": 10,
+"div": "D2",
+"w": "Rebels Amethysts",
+"l": "Gladiators Fury",
+"ff": true
 }
 ],
 "next": {
@@ -1336,8 +1343,8 @@
 {
 "date": "Thu 10 Dec",
 "div": "D1",
-"h": "Gladiators Shadows",
-"a": "Warranor Heat Fever",
+"h": "Chalkies Lightning",
+"a": "Neerim Wolves Blue",
 "time": "5:50pm",
 "venue": "Neerim South Basketball Stadium",
 "court": "Court 1",
@@ -1366,11 +1373,11 @@
 {
 "date": "Thu 10 Dec",
 "div": "D1",
-"h": "Chalkies Lightning",
-"a": "Neerim Wolves Blue",
+"h": "Gladiators Shadows",
+"a": "Warranor Heat Fever",
 "time": "9:10pm",
 "venue": "Warragul Leisure Centre",
-"court": "Court 2",
+"court": "Court 1",
 "status": "Upcoming"
 },
 {
@@ -1391,16 +1398,6 @@
 "time": "7:30pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 4",
-"status": "Upcoming"
-},
-{
-"date": "Thu 10 Dec",
-"div": "D2",
-"h": "Gladiators Fury",
-"a": "Rebels Amethysts",
-"time": "7:30pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 2",
 "status": "Upcoming"
 },
 {
