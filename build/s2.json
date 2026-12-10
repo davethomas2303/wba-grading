@@ -1,5 +1,5 @@
 {
-"asAt": "2026-12-09 15:29",
+"asAt": "2026-12-10 12:40",
 "ages": {
 "U19 Boys": {
 "nights": {
@@ -5585,6 +5585,13 @@
 "l": "Bunyip Sparks",
 "ws": 29,
 "ls": 2
+},
+{
+"r": 10,
+"div": "D1",
+"w": "Devils Liberty",
+"l": "Warranor Heat Sparrows",
+"ff": true
 }
 ],
 "next": {
@@ -5597,16 +5604,6 @@
 "h": "Chalkies Stars",
 "a": "Devils Blazers",
 "time": "5:00pm",
-"venue": "Bellbird Park Indoor Centre",
-"court": "Court 1",
-"status": "Upcoming"
-},
-{
-"date": "Thu 10 Dec",
-"div": "D1",
-"h": "Devils Liberty",
-"a": "Warranor Heat Sparrows",
-"time": "5:50pm",
 "venue": "Bellbird Park Indoor Centre",
 "court": "Court 1",
 "status": "Upcoming"
