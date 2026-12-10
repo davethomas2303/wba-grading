@@ -1,5 +1,5 @@
 {
-"asAt": "2026-12-10 14:54",
+"asAt": "2026-12-10 19:41",
 "ages": {
 "U19 Boys": {
 "nights": {
@@ -1334,32 +1334,28 @@
 "w": "Rebels Amethysts",
 "l": "Gladiators Fury",
 "ff": true
+},
+{
+"r": 10,
+"div": "D1",
+"w": "Warranor Heat Fire",
+"l": "Bunyip Flyers",
+"ws": 73,
+"ls": 42
+},
+{
+"r": 10,
+"div": "D1",
+"w": "Chalkies Lightning",
+"l": "Neerim Wolves Blue",
+"ws": 45,
+"ls": 27
 }
 ],
 "next": {
 "r": 10,
 "date": "Thu 10 Dec",
 "games": [
-{
-"date": "Thu 10 Dec",
-"div": "D1",
-"h": "Chalkies Lightning",
-"a": "Neerim Wolves Blue",
-"time": "5:50pm",
-"venue": "Neerim South Basketball Stadium",
-"court": "Court 1",
-"status": "Upcoming"
-},
-{
-"date": "Thu 10 Dec",
-"div": "D1",
-"h": "Warranor Heat Fire",
-"a": "Bunyip Flyers",
-"time": "6:40pm",
-"venue": "Bunyip Recreation Reserve",
-"court": "Court 1",
-"status": "Upcoming"
-},
 {
 "date": "Thu 10 Dec",
 "div": "D1",
@@ -4285,6 +4281,30 @@
 },
 {
 "r": 10,
+"div": "D3",
+"w": "Bunyip Fever",
+"l": "Rebels Rhinestones",
+"ws": 26,
+"ls": 14
+},
+{
+"r": 10,
+"div": "D3",
+"w": "Devils Opals",
+"l": "Bunyip Ravens",
+"ws": 37,
+"ls": 14
+},
+{
+"r": 10,
+"div": "D3",
+"w": "Gladiators Mercury",
+"l": "Neerim Wolves White",
+"ws": 32,
+"ls": 8
+},
+{
+"r": 10,
 "div": "D1",
 "w": "Bunyip Aces",
 "l": "Warranor Heat Phantoms",
@@ -4293,9 +4313,25 @@
 {
 "r": 10,
 "div": "D2",
+"w": "Warranor Heat Flames",
+"l": "Gladiators Blaze",
+"ws": 42,
+"ls": 6
+},
+{
+"r": 10,
+"div": "D2",
 "w": "Rebels Gems",
 "l": "Yarragon Wildcats",
 "ff": true
+},
+{
+"r": 10,
+"div": "D2",
+"w": "Rebels Rubies",
+"l": "Gladiators Suns",
+"ws": 33,
+"ls": 26
 }
 ],
 "next": {
@@ -4325,60 +4361,10 @@
 {
 "date": "Thu 10 Dec",
 "div": "D2",
-"h": "Gladiators Blaze",
-"a": "Warranor Heat Flames",
-"time": "6:40pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 2",
-"status": "Upcoming"
-},
-{
-"date": "Thu 10 Dec",
-"div": "D2",
-"h": "Rebels Rubies",
-"a": "Gladiators Suns",
-"time": "6:40pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 1",
-"status": "Upcoming"
-},
-{
-"date": "Thu 10 Dec",
-"div": "D2",
 "h": "Warranor Heat Falcons",
 "a": "Devils Diamonds",
 "time": "7:30pm",
 "venue": "Warragul Leisure Centre",
-"court": "Court 1",
-"status": "Upcoming"
-},
-{
-"date": "Thu 10 Dec",
-"div": "D3",
-"h": "Bunyip Ravens",
-"a": "Devils Opals",
-"time": "5:00pm",
-"venue": "Bunyip Recreation Reserve",
-"court": "Court 1",
-"status": "Upcoming"
-},
-{
-"date": "Thu 10 Dec",
-"div": "D3",
-"h": "Rebels Rhinestones",
-"a": "Bunyip Fever",
-"time": "6:40pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 4",
-"status": "Upcoming"
-},
-{
-"date": "Thu 10 Dec",
-"div": "D3",
-"h": "Gladiators Mercury",
-"a": "Neerim Wolves White",
-"time": "6:40pm",
-"venue": "Neerim South Basketball Stadium",
 "court": "Court 1",
 "status": "Upcoming"
 }
@@ -5116,6 +5102,22 @@
 "l": "Devils Braves",
 "ws": 74,
 "ls": 24
+},
+{
+"r": 10,
+"div": "D1",
+"w": "Rebels Stars",
+"l": "Devils Braves",
+"ws": 61,
+"ls": 28
+},
+{
+"r": 10,
+"div": "D1",
+"w": "Neerim Wolves White 1",
+"l": "Neerim Wolves Blue 1",
+"ws": 41,
+"ls": 38
 }
 ],
 "next": {
@@ -5179,7 +5181,8 @@
 6,
 7,
 8,
-9
+9,
+10
 ],
 "divisions": {
 "D1": [
@@ -5592,80 +5595,146 @@
 "w": "Devils Liberty",
 "l": "Warranor Heat Sparrows",
 "ff": true
+},
+{
+"r": 10,
+"div": "D1",
+"w": "Gladiators Suns",
+"l": "Bunyip Opals",
+"ws": 40,
+"ls": 3
+},
+{
+"r": 10,
+"div": "D1",
+"w": "Chalkies Stars",
+"l": "Devils Blazers",
+"ws": 16,
+"ls": 10
+},
+{
+"r": 10,
+"div": "D1",
+"w": "Warranor Heat Ballers",
+"l": "Gladiators Shadows",
+"ws": 31,
+"ls": 10
+},
+{
+"r": 10,
+"div": "D2",
+"w": "Rebels Crystals",
+"l": "Gladiators Mercury",
+"ws": 43,
+"ls": 8
+},
+{
+"r": 10,
+"div": "D2",
+"w": "Devils Sparks",
+"l": "Bunyip Sparks",
+"ws": 26,
+"ls": 2
+},
+{
+"r": 10,
+"div": "D2",
+"w": "Warranor Heat Jets",
+"l": "Neerim Wolves White",
+"ws": 35,
+"ls": 15
+},
+{
+"r": 10,
+"div": "D2",
+"w": "Chalkies Diamonds",
+"l": "Neerim Wolves Blue",
+"ws": 39,
+"ls": 16
 }
 ],
 "next": {
-"r": 10,
-"date": "Thu 10 Dec",
+"r": 11,
+"date": "Thu 17 Dec",
 "games": [
 {
-"date": "Thu 10 Dec",
+"date": "Thu 17 Dec",
 "div": "D1",
-"h": "Chalkies Stars",
-"a": "Devils Blazers",
+"h": "Bunyip Opals",
+"a": "Devils Liberty",
+"time": "5:00pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 2",
+"status": "Upcoming"
+},
+{
+"date": "Thu 17 Dec",
+"div": "D1",
+"h": "Devils Blazers",
+"a": "Gladiators Shadows",
+"time": "5:00pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 3",
+"status": "Upcoming"
+},
+{
+"date": "Thu 17 Dec",
+"div": "D1",
+"h": "Warranor Heat Ballers",
+"a": "Gladiators Suns",
 "time": "5:00pm",
 "venue": "Bellbird Park Indoor Centre",
 "court": "Court 1",
 "status": "Upcoming"
 },
 {
-"date": "Thu 10 Dec",
+"date": "Thu 17 Dec",
 "div": "D1",
-"h": "Gladiators Suns",
-"a": "Bunyip Opals",
+"h": "Warranor Heat Sparrows",
+"a": "Chalkies Stars",
 "time": "5:50pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 4",
 "status": "Upcoming"
 },
 {
-"date": "Thu 10 Dec",
-"div": "D1",
-"h": "Gladiators Shadows",
-"a": "Warranor Heat Ballers",
-"time": "6:40pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 3",
-"status": "Upcoming"
-},
-{
-"date": "Thu 10 Dec",
+"date": "Thu 17 Dec",
 "div": "D2",
-"h": "Gladiators Mercury",
-"a": "Rebels Crystals",
+"h": "Rebels Crystals",
+"a": "Warranor Heat Jets",
 "time": "5:00pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 4",
 "status": "Upcoming"
 },
 {
-"date": "Thu 10 Dec",
+"date": "Thu 17 Dec",
 "div": "D2",
-"h": "Warranor Heat Jets",
-"a": "Neerim Wolves White",
-"time": "5:00pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 1",
-"status": "Upcoming"
-},
-{
-"date": "Thu 10 Dec",
-"div": "D2",
-"h": "Bunyip Sparks",
-"a": "Devils Sparks",
+"h": "Devils Sparks",
+"a": "Chalkies Diamonds",
 "time": "5:50pm",
 "venue": "Bellbird Park Indoor Centre",
 "court": "Court 2",
 "status": "Upcoming"
 },
 {
-"date": "Thu 10 Dec",
+"date": "Thu 17 Dec",
 "div": "D2",
-"h": "Chalkies Diamonds",
-"a": "Neerim Wolves Blue",
+"h": "Neerim Wolves White",
+"a": "Bunyip Sparks",
 "time": "5:50pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 1",
+"status": "Upcoming"
+},
+{
+"date": "Thu 17 Dec",
+"div": "D2",
+"h": "Neerim Wolves Blue",
+"a": "Gladiators Mercury",
+"time": "5:50pm",
+"venue": "Warragul Leisure Centre",
+"court": "Court 2",
 "status": "Upcoming"
 }
 ],
