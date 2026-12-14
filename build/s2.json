@@ -1,5 +1,5 @@
 {
-"asAt": "2026-12-13 19:21",
+"asAt": "2026-12-14 13:36",
 "ages": {
 "U19 Boys": {
 "nights": {
@@ -1453,8 +1453,8 @@
 "h": "Bunyip Dream",
 "a": "Chalkies Lightning",
 "time": "8:20pm",
-"venue": "Warragul Leisure Centre",
-"court": "Court 3",
+"venue": "Bunyip Recreation Reserve",
+"court": "Court 1",
 "status": "Upcoming"
 },
 {
@@ -1473,8 +1473,8 @@
 "h": "Warranor Heat Fever",
 "a": "Bunyip Fire",
 "time": "8:20pm",
-"venue": "Bunyip Recreation Reserve",
-"court": "Court 1",
+"venue": "Warragul Leisure Centre",
+"court": "Court 3",
 "status": "Upcoming"
 },
 {
@@ -2418,6 +2418,13 @@
 "l": "Rebels Suns",
 "ws": 62,
 "ls": 48
+},
+{
+"r": 10,
+"div": "D3",
+"w": "Gladiators Maximus",
+"l": "Rebels Hurricanes",
+"ff": true
 }
 ],
 "next": {
@@ -2501,16 +2508,6 @@
 "a": "Devils Knights",
 "time": "7:30pm",
 "venue": "Bunyip Recreation Reserve",
-"court": "Court 1",
-"status": "Upcoming"
-},
-{
-"date": "Tue 15 Dec",
-"div": "D3",
-"h": "Gladiators Maximus",
-"a": "Rebels Hurricanes",
-"time": "7:30pm",
-"venue": "Warragul Leisure Centre",
 "court": "Court 1",
 "status": "Upcoming"
 },
