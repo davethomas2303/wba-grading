@@ -1,5 +1,5 @@
 {
-"asAt": "2026-12-16 17:18",
+"asAt": "2026-12-16 20:03",
 "ages": {
 "U19 Boys": {
 "nights": {
@@ -7189,6 +7189,13 @@
 "l": "Gladiators Trojans",
 "ws": 27,
 "ls": 18
+},
+{
+"r": 11,
+"div": "D2",
+"w": "Gladiators Caesars",
+"l": "Gladiators Felix",
+"ff": true
 }
 ],
 "next": {
@@ -7243,16 +7250,6 @@
 "time": "5:50pm",
 "venue": "Warragul Leisure Centre",
 "court": "Court 3",
-"status": "Upcoming"
-},
-{
-"date": "Fri 18 Dec",
-"div": "D2",
-"h": "Gladiators Felix",
-"a": "Gladiators Caesars",
-"time": "5:50pm",
-"venue": "Neerim South Basketball Stadium",
-"court": "Court 1",
 "status": "Upcoming"
 },
 {
